@@ -6,6 +6,7 @@ import {
 } from "react-router-dom";
 
 import { AnimatePresence } from "motion/react";
+
 import { useEffect } from "react";
 
 import Navbar from "./components/Navbar";
@@ -16,6 +17,7 @@ import PageTransition from "./components/PageTransition";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import Projects from "./pages/Projects";
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -30,10 +32,7 @@ function AnimatedRoutes() {
         <Routes location={location}>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route
-            path="/projects"
-            element={<h1>Projects Page</h1>}
-          />
+          <Route path="/projects" element={<Projects />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
       </PageTransition>
